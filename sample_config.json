@@ -1,0 +1,19 @@
+{
+  "_comment": "Default scenario used by the app (set in the sidebar). Shown here for reference.",
+  "data_source": "Synthetic - wide prices (built-in)",
+  "assets": "all 10 PSX_SIM_ assets",
+  "portfolio_value_rs": 1000000,
+  "weights": "equal (10% each)",
+  "max_weight_per_asset": 0.20,
+  "optimization": "long-only minimum variance",
+  "covariance": "sample (Ledoit-Wolf optional)",
+  "drift": "historical (manual optional)",
+  "volatility": "historical (manual optional)",
+  "var_confidence_levels": [0.90, 0.95, 0.99],
+  "horizons_days": [1, 10],
+  "monte_carlo_paths": 5000,
+  "random_seed": 42,
+  "trading_days_per_year": 252,
+  "risk_free_rate": 0.0,
+  "ml": {"forward_horizon_days": 10, "train_fraction": 0.7, "trees": 200, "max_depth": 6, "random_state": 42}
+}
